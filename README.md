@@ -2,7 +2,7 @@
 
 Hackathon submission for the Assistive Innovation Challenge 2026.
 I wanted to test out IBM Bob + Claude Code, and build a cross-platform, privacy-first financial literacy and voice assistant built with Streamlit.
-[![Watch the hackathon submission video.](https://img.youtube.com/vi/THZVBND2SmI/maxresdefault.jpg)](https://youtu.be/THZVBND2SmI)
+[![Watch the hackathon submission video.](https://img.youtube.com/vi/THZVBND2SmI/hqdefault.jpg)](https://youtu.be/THZVBND2SmI)
 
 I moved to Toronto as a young immigrant student alongside my parents and realized we knew almost nothing about how money works here. Standard financial literacy content rarely accounts for immigrants or women with disabilities, assuming dense reading ability and native-language fluency across jurisdictions.
 
