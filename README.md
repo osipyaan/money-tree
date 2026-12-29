@@ -1,7 +1,7 @@
 # money tree: ai-powered accessible financial literacy
 
 Hackathon submission for the Assistive Innovation Challenge 2026.
-I wanted to test out IBM Bob + Claude Code, and build a cross-platform, privacy-first financial literacy and voice assistant built with Streamlit.
+I wanted to test out IBM Bob + Claude Code, and build a cross-platform, privacy-first financial literacy and voice assistant built with Streamlit. Watch the submission video below:
 
 
 [![Watch the hackathon submission video.](https://img.youtube.com/vi/THZVBND2SmI/hqdefault.jpg)](https://youtu.be/THZVBND2SmI)
